@@ -35,12 +35,12 @@
     {
       "baseConfig": "upstream",
       "configFileName": "config-audio-classification.json",
-      "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/configs/apps-config1/config-audio-classification.json"
+      "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/configs/apps-config1/v1/config-audio-classification.json"
     },
     {
       "baseConfig": "downstream",
       "configFileName": "config-audio-classification.json",
-      "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/gst-plugins-imsdk/refs/heads/main/gst-sample-apps/gst-ai-audio-classification/config-audio-classification.json"
+      "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/qimsdk/ec33d780eb429c5b09bc519b1ddb3ecf39caafb3/gstreamer/gst-sample-apps/gst-ai-audio-classification/config-audio-classification.json"
     }
   ],
   "OverlaySupport": [

@@ -28,7 +28,7 @@
     {
       "baseConfig": "downstream",
       "configFileName": "config-multi-input-output-object-detection.json",
-      "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/gst-plugins-imsdk/refs/heads/main/gst-sample-apps/gst-ai-multi-input-output-object-detection/config-multi-input-output-object-detection.json"
+      "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/qimsdk/ec33d780eb429c5b09bc519b1ddb3ecf39caafb3/gstreamer/gst-sample-apps/gst-ai-multi-input-output-object-detection/config-multi-input-output-object-detection.json"
     }
   ],
   "OverlaySupport": [
