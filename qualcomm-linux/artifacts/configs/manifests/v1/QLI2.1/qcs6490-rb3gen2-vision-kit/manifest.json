@@ -74,12 +74,12 @@
                 {
                     "baseConfig": "upstream",
                     "configFileName": "config_classification.json",
-                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/configs/apps-config1/config_classification.json"
+                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/configs/apps-config1/v1/config_classification.json"
                 },
                 {
                     "baseConfig": "downstream",
                     "configFileName": "config_classification.json",
-                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/gst-plugins-imsdk/refs/heads/main/gst-sample-apps/gst-ai-classification/config_classification.json"
+                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/qimsdk/ec33d780eb429c5b09bc519b1ddb3ecf39caafb3/gstreamer/gst-sample-apps/gst-ai-classification/config_classification.json"
                 }
             ],
             "mediaFiles": [
@@ -119,12 +119,12 @@
                 {
                     "baseConfig": "upstream",
                     "configFileName": "config_detection.json",
-                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/configs/apps-config1/config_detection.json"
+                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/configs/apps-config1/v1/config_detection.json"
                 },
                 {
                     "baseConfig": "downstream",
                     "configFileName": "config_detection.json",
-                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/gst-plugins-imsdk/refs/heads/main/gst-sample-apps/gst-ai-object-detection/config_detection.json"
+                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/qimsdk/ec33d780eb429c5b09bc519b1ddb3ecf39caafb3/gstreamer/gst-sample-apps/gst-ai-object-detection/config_detection.json"
                 }
             ],
             "mediaFiles": [
@@ -153,12 +153,12 @@
                 {
                     "baseConfig": "upstream",
                     "configFileName": "config_pose.json",
-                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/configs/apps-config1/config_pose.json"
+                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/configs/apps-config1/v1/config_pose.json"
                 },
                 {
                     "baseConfig": "downstream",
                     "configFileName": "config_pose.json",
-                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/gst-plugins-imsdk/refs/heads/main/gst-sample-apps/gst-ai-pose-detection/config_pose.json"
+                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/qimsdk/ec33d780eb429c5b09bc519b1ddb3ecf39caafb3/gstreamer/gst-sample-apps/gst-ai-pose-detection/config_pose.json"
                 }
             ],
             "mediaFiles": [
@@ -184,12 +184,12 @@
                 {
                     "baseConfig": "upstream",
                     "configFileName": "config-event-encoder.json",
-                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/configs/apps-config1/config-event-encoder.json"
+                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/configs/apps-config1/v1/config-event-encoder.json"
                 },
                 {
                     "baseConfig": "downstream",
                     "configFileName": "config-event-encoder.json",
-                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/gst-plugins-imsdk/refs/heads/main/gst-sample-apps/gst-ai-event-encoder/config-event-encoder.json"
+                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/qimsdk/ec33d780eb429c5b09bc519b1ddb3ecf39caafb3/gstreamer/gst-sample-apps/gst-ai-event-encoder/config-event-encoder.json"
                 }
             ],
             "mediaFiles": [
@@ -235,12 +235,12 @@
                 {
                     "baseConfig": "upstream",
                     "configFileName": "config_segmentation.json",
-                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/configs/apps-config1/config_segmentation.json"
+                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/configs/apps-config1/v1/config_segmentation.json"
                 },
                 {
                     "baseConfig": "downstream",
                     "configFileName": "config_segmentation.json",
-                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/gst-plugins-imsdk/refs/heads/main/gst-sample-apps/gst-ai-segmentation/config_segmentation.json"
+                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/qimsdk/1595db36bfa2e85ab4616828c422bdc6bab94d3d/gstreamer/gst-sample-apps/gst-ai-segmentation/config_segmentation.json"
                 }
             ],
             "mediaFiles": [
@@ -266,12 +266,12 @@
                 {
                     "baseConfig": "upstream",
                     "configFileName": "config_monodepth.json",
-                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/configs/apps-config1/config_monodepth.json"
+                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/configs/apps-config1/v1/config_monodepth.json"
                 },
                 {
                     "baseConfig": "downstream",
                     "configFileName": "config_monodepth.json",
-                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/gst-plugins-imsdk/refs/heads/main/gst-sample-apps/gst-ai-monodepth/config_monodepth.json"
+                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/qimsdk/ec33d780eb429c5b09bc519b1ddb3ecf39caafb3/gstreamer/gst-sample-apps/gst-ai-monodepth/config_monodepth.json"
                 }
             ],
             "mediaFiles": [
@@ -317,7 +317,7 @@
                 {
                     "baseConfig": "downstream",
                     "configFileName": "config-superresolution.json",
-                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/gst-plugins-imsdk/refs/heads/main/gst-sample-apps/gst-ai-superresolution/config-superresolution.json"
+                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/qimsdk/1595db36bfa2e85ab4616828c422bdc6bab94d3d/gstreamer/gst-sample-apps/gst-ai-superresolution/config-superresolution.json"
                 }
             ],
             "mediaFiles": [
@@ -349,7 +349,7 @@
                 {
                     "baseConfig": "downstream",
                     "configFileName": "config-multistream-inference.json",
-                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/gst-plugins-imsdk/refs/heads/main/gst-sample-apps/gst-ai-multistream-inference/config-multistream-inference.json"
+                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/qimsdk/ec33d780eb429c5b09bc519b1ddb3ecf39caafb3/gstreamer/gst-sample-apps/gst-ai-multistream-inference/config-multistream-inference.json"
                 }
             ],
             "mediaFiles": [
@@ -451,12 +451,12 @@
                 {
                     "baseConfig": "upstream",
                     "configFileName": "config-metadata-parser.json",
-                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/configs/apps-config1/config-metadata-parser.json"
+                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/configs/apps-config1/v1/config-metadata-parser.json"
                 },
                 {
                     "baseConfig": "downstream",
                     "configFileName": "config-metadata-parser.json",
-                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/gst-plugins-imsdk/refs/heads/main/gst-sample-apps/gst-ai-metadata-parser-example/config-metadata-parser.json"
+                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/qimsdk/ec33d780eb429c5b09bc519b1ddb3ecf39caafb3/gstreamer/gst-sample-apps/gst-ai-metadata-parser-example/config-metadata-parser.json"
                 }
             ],
             "mediaFiles": [
@@ -482,12 +482,12 @@
                 {
                     "baseConfig": "upstream",
                     "configFileName": "config_face_detection.json",
-                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/configs/apps-config1/config_face_detection.json"
+                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/configs/apps-config1/v1/config_face_detection.json"
                 },
                 {
                     "baseConfig": "downstream",
                     "configFileName": "config_face_detection.json",
-                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/gst-plugins-imsdk/refs/heads/main/gst-sample-apps/gst-ai-face-detection/config_face_detection.json"
+                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/qimsdk/ec33d780eb429c5b09bc519b1ddb3ecf39caafb3/gstreamer/gst-sample-apps/gst-ai-face-detection/config_face_detection.json"
                 }
             ],
             "mediaFiles": [
@@ -513,12 +513,12 @@
                 {
                     "baseConfig": "upstream",
                     "configFileName": "config-audio-classification.json",
-                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/configs/apps-config1/config-audio-classification.json"
+                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/configs/apps-config1/v1/config-audio-classification.json"
                 },
                 {
                     "baseConfig": "downstream",
                     "configFileName": "config-audio-classification.json",
-                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/gst-plugins-imsdk/refs/heads/main/gst-sample-apps/gst-ai-audio-classification/config-audio-classification.json"
+                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/qimsdk/1595db36bfa2e85ab4616828c422bdc6bab94d3d/gstreamer/gst-sample-apps/gst-ai-audio-classification/config-audio-classification.json"
                 }
             ],
             "mediaFiles": [
@@ -565,12 +565,12 @@
                 {
                     "baseConfig": "upstream",
                     "configFileName": "config-usb-camera-app.json",
-                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/configs/apps-config1/config-usb-camera-app.json"
+                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/configs/apps-config1/v1/config-usb-camera-app.json"
                 },
                 {
                     "baseConfig": "downstream",
                     "configFileName": "config-usb-camera-app.json",
-                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/gst-plugins-imsdk/refs/heads/main/gst-sample-apps/gst-ai-usb-camera-app/config-usb-camera-app.json"
+                    "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/qimsdk/59d7f7198d9aa9e46aee326ad5f72c9e17cba200/gstreamer/gst-sample-apps/gst-ai-usb-camera-app/config-usb-camera-app.json"
                 }
             ],
             "displayName": "AI USB Camera Application"
