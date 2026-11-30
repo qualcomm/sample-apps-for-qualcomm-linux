@@ -56,7 +56,7 @@
     {
       "baseConfig": "downstream",
       "configFileName": "config-face-recognition.json",
-      "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/gst-plugins-imsdk/refs/heads/main/gst-sample-apps/gst-ai-face-recognition/config-face-recognition.json"
+      "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/qimsdk/ec33d780eb429c5b09bc519b1ddb3ecf39caafb3/gstreamer/gst-sample-apps/gst-ai-face-recognition/config-face-recognition.json"
     }
   ],
   "OverlaySupport": [

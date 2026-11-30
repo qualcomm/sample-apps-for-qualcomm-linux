@@ -28,12 +28,12 @@
     {
       "baseConfig": "upstream",
       "configFileName": "config-metadata-parser.json",
-      "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/configs/apps-config1/config-metadata-parser.json"
+      "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/configs/apps-config1/v1/config-metadata-parser.json"
     },
     {
       "baseConfig": "downstream",
       "configFileName": "config-metadata-parser.json",
-      "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/gst-plugins-imsdk/refs/heads/main/gst-sample-apps/gst-ai-metadata-parser-example/config-metadata-parser.json"
+      "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/qimsdk/ec33d780eb429c5b09bc519b1ddb3ecf39caafb3/gstreamer/gst-sample-apps/gst-ai-metadata-parser-example/config-metadata-parser.json"
     }
   ],
   "OverlaySupport": [

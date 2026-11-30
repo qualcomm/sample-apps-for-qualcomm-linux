@@ -25,12 +25,12 @@
     {
       "baseConfig": "upstream",
       "configFileName": "config-usb-camera-app.json",
-      "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/configs/apps-config1/config-usb-camera-app.json"
+      "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/configs/apps-config1/v1/config-usb-camera-app.json"
     },
     {
       "baseConfig": "downstream",
       "configFileName": "config-usb-camera-app.json",
-      "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/gst-plugins-imsdk/refs/heads/main/gst-sample-apps/gst-ai-usb-camera-app/config-usb-camera-app.json"
+      "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/qimsdk/ec33d780eb429c5b09bc519b1ddb3ecf39caafb3/gstreamer/gst-sample-apps/gst-ai-usb-camera-app/config-usb-camera-app.json"
     }
   ],
   "OverlaySupport": [
