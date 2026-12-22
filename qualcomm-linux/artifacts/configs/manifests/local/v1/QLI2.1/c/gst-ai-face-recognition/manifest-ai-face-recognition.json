@@ -1,5 +1,5 @@
 {
-  "Version": "2.1",
+  "Version": "2.0",
   "ApplicationName": "gst-ai-face-recognition",
   "ApplicationType": "AI",
   "ApplicationSourceCheckSum": "",
@@ -44,9 +44,9 @@
     }
   ],
   "AIModelsSupportedByApplication": [],
-  "AIModelLocation": "$HOME/Downloads/qimsdk_samples/models/",
-  "AILabelLocation": "$HOME/Downloads/qimsdk_samples/labels/",
-  "AISettingFileLocation": "$HOME/Downloads/qimsdk_samples/labels/",
+  "AIModelLocation": "/etc/models/",
+  "AILabelLocation": "/etc/labels/",
+  "AISettingFileLocation": "/etc/labels/",
   "ConfigFile": "config-face-recognition.json",
   "ConfigFileLocation": "/etc/configs/",
   "ApplicationKeyWords": [
@@ -56,7 +56,7 @@
     {
       "baseConfig": "downstream",
       "configFileName": "config-face-recognition.json",
-      "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/qimsdk/ec33d780eb429c5b09bc519b1ddb3ecf39caafb3/gstreamer/gst-sample-apps/gst-ai-face-recognition/config-face-recognition.json"
+      "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/gst-plugins-imsdk/refs/heads/main/gst-sample-apps/gst-ai-face-recognition/config-face-recognition.json"
     }
   ],
   "OverlaySupport": [

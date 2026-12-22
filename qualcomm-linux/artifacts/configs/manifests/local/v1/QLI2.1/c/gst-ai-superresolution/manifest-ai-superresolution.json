@@ -1,5 +1,5 @@
 {
-  "Version": "2.1",
+  "Version": "1.8",
   "Applicationme": "gst-ai-superresolution",
   "ApplicationType": "AI",
   "ApplicationSourceCheckSum": "",
@@ -32,13 +32,13 @@
       "LabelDownloadURL": ""
     }
   ],
-  "AIModelLocation": "$HOME/Downloads/qimsdk_samples/models/",
-  "AILabelLocation": "$HOME/Downloads/qimsdk_samples/labels/",
+  "AIModelLocation": "/etc/models/",
+  "AILabelLocation": "/etc/labels/",
   "ConfigFile": "config-superresolution.json",
   "ConfigFileLocation": "/etc/configs/",
   "MediaFileUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/videos/video.mp4",
   "MediaFileName": "video.mp4",
-  "MediaLocation": "$HOME/Downloads/qimsdk_samples/media/",
+  "MediaLocation": "/etc/media/",
   "ApplicationKeyWords": [
     "Superresolution"
   ],
@@ -46,7 +46,7 @@
     {
       "baseConfig": "downstream",
       "configFileName": "config-superresolution.json",
-      "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/qimsdk/ec33d780eb429c5b09bc519b1ddb3ecf39caafb3/gstreamer/gst-sample-apps/gst-ai-superresolution/config-superresolution.json"
+      "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/gst-plugins-imsdk/refs/heads/main/gst-sample-apps/gst-ai-superresolution/config-superresolution.json"
     }
   ],
   "OverlaySupport": [

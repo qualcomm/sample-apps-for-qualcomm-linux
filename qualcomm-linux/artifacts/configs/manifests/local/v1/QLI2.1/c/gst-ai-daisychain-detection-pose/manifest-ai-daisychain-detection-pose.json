@@ -1,5 +1,5 @@
 {
-  "Version": "2.1",
+  "Version": "2.0",
   "ApplicationName": "gst-ai-daisychain-detection-pose",
   "ApplicationType": "AI",
   "ApplicationSourceCheckSum": "",
@@ -21,14 +21,14 @@
     }
   ],
   "AIModelsSupportedByApplication": [],
-  "AIModelLocation": "$HOME/Downloads/qimsdk_samples/models/",
-  "AILabelLocation": "$HOME/Downloads/qimsdk_samples/labels/",
-  "AISettingFileLocation": "$HOME/Downloads/qimsdk_samples/labels/",
+  "AIModelLocation": "/etc/models/",
+  "AILabelLocation": "/etc/labels/",
+  "AISettingFileLocation": "/etc/labels/",
   "ConfigFile": "config-daisychain-detection-pose.json",
   "ConfigFileLocation": "/etc/configs/",
   "MediaFileUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/videos/video.mp4",
   "MediaFileName": "video.mp4",
-  "MediaLocation": "$HOME/Downloads/qimsdk_samples/media/",
+  "MediaLocation": "/etc/media/",
   "ApplicationKeyWords": [
     "DaisychainDetectionPose",
     "DaisychainDetection"
@@ -37,12 +37,12 @@
     {
       "baseConfig": "upstream",
       "configFileName": "config-daisychain-detection-pose.json",
-      "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/configs/apps-config1/v1/config-daisychain-detection-pose.json"
+      "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/sample-apps-for-qualcomm-linux/refs/heads/main/qualcomm-linux/artifacts/configs/apps-config1/config-daisychain-detection-pose.json"
     },
     {
       "baseConfig": "downstream",
       "configFileName": "config-daisychain-detection-pose.json",
-      "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/qimsdk/ec33d780eb429c5b09bc519b1ddb3ecf39caafb3/gstreamer/gst-sample-apps/gst-ai-daisychain-detection-pose/config-daisychain-detection-pose.json"
+      "configFileDownloadUrl": "https://raw.githubusercontent.com/qualcomm/gst-plugins-imsdk/refs/heads/main/gst-sample-apps/gst-ai-daisychain-detection-pose/config-daisychain-detection-pose.json"
     }
   ],
   "OverlaySupport": [
